@@ -1,0 +1,19 @@
+h1 {
+    color: black;
+    text-align: center;
+    font-weight: 100px;
+}
+body {
+    background-color: rgb(255, 244, 230);
+}
+.circulo {
+  width: 250px;
+  height: 250px;
+  background-image: url('bacteria.jpg');
+  background-size: cover;
+  border-radius: 50%;
+}
+.morango{
+  text-align: justify;
+}
+
